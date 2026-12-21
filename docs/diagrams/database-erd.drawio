@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="fiNQhngGecU6Ja6ltk2N">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cat" value="CATEGORIES" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;align=center;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="40" y="120" width="240" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_pk" value="PK&amp;nbsp;&amp;nbsp;id : INTEGER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cat">
+          <mxGeometry y="30" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="cat">
+          <mxGeometry y="60" width="240" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_name" value="name : VARCHAR(100)&lt;br&gt;description : TEXT" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="cat">
+          <mxGeometry y="68" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="task" value="TASKS" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;align=center;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="400" y="90" width="260" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="task_pk" value="PK&amp;nbsp;&amp;nbsp;id : INTEGER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="task">
+          <mxGeometry y="30" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="task_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="task">
+          <mxGeometry y="60" width="260" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="task_fields" value="title : VARCHAR(150)&lt;br&gt;description : TEXT&lt;br&gt;deadline : DATETIME&lt;br&gt;priority : VARCHAR(20)&lt;br&gt;status : VARCHAR(20)&lt;br&gt;created_at : DATETIME&lt;br&gt;FK&amp;nbsp;&amp;nbsp;category_id : INTEGER" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="task">
+          <mxGeometry y="68" width="260" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="rel" value="1:N" style="edgeStyle=entityRelationEdgeStyle;fontSize=14;fontStyle=1;html=1;startArrow=ERmandOne;endArrow=ERmany;endFill=0;startFill=0;strokeWidth=2;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="cat" target="task">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
